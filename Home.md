@@ -1,0 +1,1 @@
+Foi criada a classe Triangulo a partir de uma extensão da Classe Shape proposta nos slides. A herança facilita criar uma classe mais específica que _Shape_, modificando-a.
